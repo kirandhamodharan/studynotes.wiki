@@ -21,22 +21,22 @@
 
 ***
 **Run docker image**
-* ``docker run -d redis`` [-d Option::: Runs in background]
-* ``docker run -d -p 80:80 webserver-image:v1`` [Binds port on the container to the Host]
-* ``docker run -d --name redisMapped -v /opt/docker/data/redis:/data redis`` [-v option::: maps path on Docker Host to the containers]
-* ``docker run -it ubuntu bash`` .....allows to get access to a bash shell inside of a container.
-* ``docker run -e NODE_ENV=production`` .. allows you to set environment variable
+* `docker run -d redis` [-d Option::: Runs in background]
+* `docker run -d -p 80:80 webserver-image:v1` [Binds port on the container to the Host `-p <host port:container port>`]
+* `docker run -d --name redisMapped -v /opt/docker/data/redis:/data redis` [-v option::: maps path on Docker Host to the containers]
+* `docker run -it ubuntu bash` .....allows to get access to a bash shell inside of a container.
+* `docker run -e NODE_ENV=production` .. allows you to set environment variable
 ```````
 To create a static web server using nginx server
 1. FROM nginx:alpine
 2. COPY . /usr/share/nginx/html
 ```````
-* ``docker run -d --name redisMapped -v /opt/docker/data/redis:/data redis`` [-v option::: maps path on Docker Host to the containers]
-* ``docker run -it ubuntu bash`` allows to get access to a bash shell inside of a container.
+* `docker run -d --name redisMapped -v /opt/docker/data/redis:/data redis` [-v option::: maps path on Docker Host to the containers]
+* `docker run -it ubuntu bash` allows to get access to a bash shell inside of a container.
 
 ***
 **Logs**
 
-* ``docker logs <friendly-name|container-id>`` -- provides more details about a running container, such as IP address.
-* ``docker inspect <friendly-name|container-id>``
+* `docker logs <friendly-name|container-id>` -- provides more details about a running container, such as IP address.
+* `docker inspect <friendly-name|container-id>`
 
