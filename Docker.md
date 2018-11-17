@@ -1,8 +1,4 @@
-BUILD
-=============
-docker build -t mytestimage:v1 .
-
-SYNTAX / COMMANDS OF DOCKERFILE
+**SYNTAX / COMMANDS OF DOCKERFILE**
 ==========================
 FROM <base image>
 COPY <src> <dest>
@@ -10,6 +6,10 @@ EXPOSE <port>
 RUN <command> -- execute commands as if they're running from a command shell
 CMD .. the default command to run when a container is launched. Eg:- CMD ["nginx", "-g", "daemon off;"]
 ENTRYPOINT .. Alternative to CMD command.. ENTRYPOINT defines a command which can have arguments passed to it when the container launches.
+
+**BUILD**
+=============
+docker build -t mytestimage:v1 .
 
 SEARCH
 =============
