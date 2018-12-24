@@ -35,8 +35,8 @@ To create a static web server using nginx server
 * `docker run -it ubuntu bash` allows to get access to a bash shell inside of a container.
 
 ***
-**Logs**
+**Container related**
 
 * `docker logs <friendly-name|container-id>` -- provides more details about a running container, such as IP address.
-* `docker inspect <friendly-name|container-id>`
+* `docker inspect [OPTIONS] NAME|ID [NAME|ID...]`
 
