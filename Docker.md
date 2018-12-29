@@ -12,9 +12,8 @@
 * ``docker build -t mytestimage:v1 .``
 ***
 **TAG**
-* ``docker tag <umgname1><ver1> <umgname2><ver2>
-'tag' creates new reference of an existing image. [same as "-t" option for "docker build"]
-``
+* ``docker tag <umgname1><ver1> <umgname2><ver2>``
+* 'tag' creates new reference of an existing image. [same as "-t" option for "docker build"]. The image Id will be same for the new tag name created
 ***
 **SEARCH**
 * Search for a image in remote registry ``docker search <name>``
