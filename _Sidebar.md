@@ -6,5 +6,5 @@
     </ul>
   </li>
   <li><a href="Docker">Docker</a></li>
-  <li><a href="Micronaut">micronaut</a></li>
+  <li><a href="Micronaut">Micronaut</a></li>
 </ul>
