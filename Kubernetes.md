@@ -42,3 +42,17 @@ Kubernetes can be installed using different configurations. The four major insta
 * Single-Node etcd, Single-Master, and Multi-Worker Installation
 * Single-Node etcd, Multi-Master, and Multi-Worker Installation
 * Multi-Node etcd, Multi-Master, and Multi-Worker Installation
+
+On-Premise Installation
+* On-Premise VMs .. minikube
+* On-Premise Bare Metal
+
+Cloud Installation
+* Hosted Solutions - Amazon EKS (Elastic Container Service for Kubernetes), Google Kubernetes Engine (GKE)
+* Turnkey Cloud Solutions  
+Installation Tools
+* kubeadm - secure and recommended way to bootstrap the Kubernetes cluster. Does not provision machines
+* KubeSpray - KubeSpray is based on Ansible.. Supports AWS, GCE, Azure, OpenStack, or bare metal.
+* Kops - AWS is currently supported
+
+
