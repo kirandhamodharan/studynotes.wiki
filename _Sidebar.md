@@ -9,4 +9,9 @@
   <li><a href="Docker">Docker</a></li>
   <li><a href="Micronaut">Micronaut</a></li>
   <li><a href="12-factor-apps">Twelve Factor Apps</a></li>
+  <li>Kubernetes
+    <ul>
+      <li><a href="Set up Virtual Machines - Ubuntu">Ubuntu Scripts</a></li>
+    </ul>
+  </li>
 </ul>
