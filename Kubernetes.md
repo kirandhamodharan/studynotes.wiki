@@ -55,4 +55,10 @@ Installation Tools
 * KubeSpray - KubeSpray is based on Ansible.. Supports AWS, GCE, Azure, OpenStack, or bare metal.
 * Kops - AWS is currently supported
 
-
+### Access Kubernetes cluster via
+* Command Line Interface (CLI) -- kubectl
+* Graphical User Interface (GUI) -- Dashboard
+* APIs - http call to the API server (running on the master node) directly. Types of endpoints  
+    1. Core Group (/api/v1)
+    2. Named Group
+    3. System-wide system-wide API endpoints, like /healthz, /logs, /metrics, /ui, etc
