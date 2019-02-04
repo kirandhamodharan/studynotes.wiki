@@ -61,4 +61,9 @@ Installation Tools
 * APIs - http call to the API server (running on the master node) directly. Types of endpoints  
     1. Core Group (/api/v1)
     2. Named Group
-    3. System-wide system-wide API endpoints, like /healthz, /logs, /metrics, /ui, etc
+    3. System-wide system-wide API endpoints, like /healthz, /logs, /metrics, /ui, etc  
+## Install kubectl
+https://kubernetes.io/docs/tasks/tools/install-kubectl/#install-kubectl  
+kubectl proxy -> exposes up a proxy endpoint to access the cluster from outside
+
+
