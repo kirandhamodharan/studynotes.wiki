@@ -15,3 +15,8 @@ Last In First Out
 
 ## Queue
 First In First Out
+
+## Tree
+Hierarchical data structure  
+Binary tree - max of 2 child nodes only - left and right child nodes
+
