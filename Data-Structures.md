@@ -1,6 +1,7 @@
 * Arrays
 * LinkedList
 * Stack
+* Queue
 
 ## Arrays
 Similar objects.  
@@ -12,3 +13,5 @@ A node has reference to next node
 ## Stack
 Last In First Out
 
+## Queue
+First In First Out
