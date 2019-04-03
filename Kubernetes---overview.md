@@ -22,6 +22,10 @@ Kubernetes (or other _Container orchestrators_) ensure applications
 * Bind containers of similar type to a higher-level construct, like services, so we don't have to deal with individual containers
 
 
+### Where to Deploy Container Orchestrators?
+* bare metal, VMs, on-premise, or on a cloud of our choice.
+*  installers available to set up Kubernetes on the cloud, like Google Kubernetes Engine on Google Cloud, or Azure Container Service on Microsoft Azure. 
+
 At a very high level, Kubernetes has the following main components:
 * One or more master nodes
 * One or more worker nodes
