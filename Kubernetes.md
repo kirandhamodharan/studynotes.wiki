@@ -18,6 +18,8 @@ Kubernetes (or other _Container orchestrators_) ensure applications
 * Can update/rollback without any downtime.
 * Are accessible from the external world 
 * Can discover other applications automatically, and communicate with each other
+* Bind containers and storage
+* Bind containers of similar type to a higher-level construct, like services, so we don't have to deal with individual containers
 
 
 At a very high level, Kubernetes has the following main components:
