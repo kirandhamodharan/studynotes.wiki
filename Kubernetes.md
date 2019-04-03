@@ -1,7 +1,15 @@
 ## Overview
 * Containers - A container image bundles the application along with its runtime and dependencies. We use that image to create an isolated executable environment, known as container. 
 * Container Runtimes - run the images as containers. Some examples of container runtimes: runC, containerd, or rkt
-* Container orchestrator - creating a single controller/management unit connecting multiple nodes together. **Kubernetes** is a tool for _Container orchestrator_
+* Container orchestrator - creating a single controller/management unit connecting multiple nodes together. **Kubernetes** is a tool for _Container orchestrator_. Few examples of Container Orchestrator tools :-
+1. Kubernets
+2. Docker Swarm
+3. Amazon ECS
+4. Apache Mesos  
+Container orchestration platforms using Kubernetes (build on top of Kubernetes)
+1. Amazon Elastic Container Service for Kubernetes (Amazon EKS)
+2. Google Cloud Kubernetes Engine
+3. Azure Kubernetes Service (AKS
 
 Kubernetes (or other _Container orchestrators_) ensure applications 
 * Can scale, and do this on-demand
