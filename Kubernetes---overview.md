@@ -26,6 +26,16 @@ Kubernetes (or other _Container orchestrators_) ensure applications
 * bare metal, VMs, on-premise, or on a cloud of our choice.
 *  installers available to set up Kubernetes on the cloud, like Google Kubernetes Engine on Google Cloud, or Azure Container Service on Microsoft Azure. 
 
+### Key Kubernetes features
+* Automatic binpacking - automatically schedules the containers based on resource usage and constraints,
+* Self-healing - automatically replaces and reschedules the containers from failed nodes. health checks..
+* Horizontal scaling - automatically scale applications based on resource usage like CPU / memory (or customer metrics)
+* Service discovery and Load balancing - groups sets of containers and refers to them via a (DNS), also called a * Kubernetes service. load-balances requests between containers of a given service.
+* Automated rollouts and rollbacks - roll out and roll back new versions of an application, NO downtime.
+* Secrets and configuration management - manage secrets and configuration details for an application
+* Storage orchestration - mount local, external, and storage solutions to the containers in a seamless manner, based on software-defined storage (SDS).
+* Batch execution - Besides long running jobs, Kubernetes also supports batch execution.
+
 At a very high level, Kubernetes has the following main components:
 * One or more master nodes
 * One or more worker nodes
