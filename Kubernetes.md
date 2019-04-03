@@ -1,3 +1,7 @@
+## Overview
+* Containers - Example of container runtimes : runC, containerd, or rkt
+* Container orchestrator - creating a single controller/management unit connecting multiple nodes together. **Kubernetes** is a tool for _Container orchestrator_
+
 At a very high level, Kubernetes has the following main components:
 * One or more master nodes
 * One or more worker nodes
