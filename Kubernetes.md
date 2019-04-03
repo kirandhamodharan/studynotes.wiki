@@ -1,5 +1,6 @@
 ## Overview
-* Containers - Example of container runtimes : runC, containerd, or rkt
+* Containers - A container image bundles the application along with its runtime and dependencies. We use that image to create an isolated executable environment, known as container. 
+* Container Runtimes - run the images as containers. Some examples of container runtimes: runC, containerd, or rkt
 * Container orchestrator - creating a single controller/management unit connecting multiple nodes together. **Kubernetes** is a tool for _Container orchestrator_
 
 At a very high level, Kubernetes has the following main components:
