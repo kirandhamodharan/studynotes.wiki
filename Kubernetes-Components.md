@@ -21,7 +21,9 @@ Master Mode components
 ```
 **3. _Controller manager_**
 ```
-* manages different non-terminating control loops, which regulate the state of the Kubernetes cluster
+* manages different non-terminating control loops
+* control loops knows about the desired state of the objects it manages, and 
+* watches their current state through the API server
 ```
 **4. _etcd_**
 ```
@@ -29,15 +31,25 @@ Master Mode components
 * can be part of the Kubernetes Master or can be configured externally
 ```
 ## Worker nodes
-``
-1. Container runtime
+* machines (VM, physical server, etc.) which runs the applications (using Pods) 
+* controlled by the master node
+* access the applications from the external world, we connect to worker nodes (not to the master node)
+
+**1. _Container runtime_**
+```
 * To run and manage a container's lifecycle, we need a container runtime on the worker node
 * Eg:- containerd, rkt, lxd
 * Docker is a platform that uses containerd as a container runtime
-``
-2. kubelet
-
-3. kube-proxy
+```
+**2. _kubelet_**
+```
+* agent which runs on each worker node and communicates with the master node
+* receives the Pod definition and runs the containers 
+* kubelet connects to the container runtime using Container Runtime Interface (CRI).
+From [Kubernetes.io blog](https://kubernetes.io/blog/2016/12/container-runtime-interface-cri-in-kubernetes/)
+![](https://d3vv6lp55qjaqc.cloudfront.net/items/0I3X2U0S0W3r1D1z2O0Q/Image%202016-12-19%20at%2017.13.16.png)
+```
+**3. _kube-proxy_**
 ``
 
 Kubernetes can be installed using different configurations. The four major installation types are briefly presented below:
