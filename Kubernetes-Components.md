@@ -17,6 +17,7 @@ Master Mode components
 ```
 * has the resource usage information for each worker node
 * schedules the work to different worker nodes ( in terms of Pods and Services.)
+* also knows about the constraints
 ```
 **3. _Controller manager_**
 ```
