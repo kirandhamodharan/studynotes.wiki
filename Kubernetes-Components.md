@@ -37,7 +37,7 @@ Master Mode components
 
 **1. _Container runtime_**
 ```
-* To run and manage a container's lifecycle, we need a container runtime on the worker node
+* container runtime on the worker node runs and manage a container's lifecycle
 * Eg:- containerd, rkt, lxd
 * Docker is a platform that uses containerd as a container runtime
 ```
@@ -52,6 +52,10 @@ From [Kubernetes.io blog](https://kubernetes.io/blog/2016/12/container-runtime-i
 ```
 * kubelet (grpc client) connects to the CRI shim (grpc server) to perform container and image operations.
 * CRI implements two services: ImageService and RuntimeService.
+
+Some examples of CRI shims
+* dockershim
+
 ```
 
 **3. _kube-proxy_**
