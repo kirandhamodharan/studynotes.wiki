@@ -6,24 +6,24 @@ At a very high level, Kubernetes has the following main components:
 ## Master nodes
 Master Mode components
 1. API server
-``
+```
 * Performs all the administrative tasks 
 * user/operator sends REST commands to the API server
 * After executing the requests, the resulting state of the cluster is stored in the distributed key-value store
-``
+```
 2. Scheduler
-``
+```
 * schedules the work to different worker nodes ( in terms of Pods and Services.)
-``
+```
 3. Controller manager
-``
+```
 * manages different non-terminating control loops, which regulate the state of the Kubernetes cluster
-``
+```
 4. etcd
-``
+```
 * etcd is a distributed key-value store which is used to store the cluster state
 * can be part of the Kubernetes Master or can be configured externally
-``
+```
 ## Worker nodes
 ``
 1. Container runtime
