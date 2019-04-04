@@ -46,9 +46,14 @@ Master Mode components
 * agent which runs on each worker node and communicates with the master node
 * receives the Pod definition and runs the containers 
 * kubelet connects to the container runtime using Container Runtime Interface (CRI).
+```
 From [Kubernetes.io blog](https://kubernetes.io/blog/2016/12/container-runtime-interface-cri-in-kubernetes/)
 ![](https://d3vv6lp55qjaqc.cloudfront.net/items/0I3X2U0S0W3r1D1z2O0Q/Image%202016-12-19%20at%2017.13.16.png)
 ```
+* kubelet (grpc client) connects to the CRI shim (grpc server) to perform container and image operations.
+* CRI implements two services: ImageService and RuntimeService.
+```
+
 **3. _kube-proxy_**
 ``
 
