@@ -16,4 +16,5 @@
       <li><a href="Set up Virtual Machines - Ubuntu">Ubuntu Scripts</a></li>
     </ul>
   </li>
+  <li><a href="Informatica">informatica</a></li>
 </ul>
