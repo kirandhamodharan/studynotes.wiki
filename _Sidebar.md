@@ -13,6 +13,7 @@
     <ul>
       <li><a href="Kubernetes---overview">Overview</a></li>
       <li><a href="Kubernetes-Components">Components</a></li>
+      <li><a href="Kubernetes-objectmodel">Object Model</a></li>
       <li><a href="Set up Virtual Machines - Ubuntu">Ubuntu Scripts</a></li>
     </ul>
   </li>
