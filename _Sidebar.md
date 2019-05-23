@@ -3,7 +3,7 @@
   <li>AWS
     <ul>
       <li><a href="IAM">IAM</a></li>
-      <li><a href="S3">S3---Simple-Storage-Service</a></li>
+      <li><a href="S3---Simple-Storage-Service">S3</a></li>
       <li>Sub-page two</li>
     </ul>
   </li>
