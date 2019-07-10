@@ -31,6 +31,32 @@ https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/placement-groups.html
   * Not all instance types are supported for Instance Store[only some high end ones are supported]
 
 ## Elastic Block Store
+
+* **1. Provisioned IOPS SSD (io1) volumes**
+  * **SSD backed**
+  * designed for critical, I/O intensive database and application workloads, as well as throughput-intensive database and data warehouse workloads, such as HBase, Vertica, and Cassandra.
+  * Max IOPS/Volume - 64,000
+  * Use Cases - I/O-intensive NoSQL and relational databases
+
+* **2. General purpose SSD (gp2) volumes**
+  * **SSD backed**
+  * suitable for a broad range of transactional workloads, including dev/test environments, low-latency interactive applications, and **boot volumes**
+  * Max IOPS/Volume - 16,000
+  * Use Cases - Boot volumes, low-latency interactive apps, dev & test
+
+* **3. Throughput optimized HDD (st1) volumes**
+  * **HDD backed**
+  * ideal for frequently accessed, throughput intensive workloads with large datasets and large I/O sizes, such as MapReduce, Kafka, log processing, data warehouse, and ETL workloads. 
+  * Use Cases - Big data, data warehouses, log processing
+  * maximum throughput of 500 MB/s per volume.
+
+* **4. Cold HDD (sc1) volumes**
+  * **HDD backed**
+  * ideal for less frequently accessed workloads with large, cold datasets
+  * Use Cases - Colder data requiring fewer scans per day
+  * maximum throughput of 250 MB/s per volume.
+  * lowest cost per GB of all EBS volume types
+    
 * while taking a snapshot of an Amazon Elastic Block Store (Amazon EBS) volume, there is NO downtime
 * While restoring an Amazon Elastic Block Store (Amazon EBS) volume from a snapshot, data will be available immediately. The volume is created immediately but the data is loaded lazily. This means that the
 * volume can be accessed upon creation, and if the data being requested has not yet been restored, it will be restored upon first request.
