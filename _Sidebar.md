@@ -4,6 +4,7 @@
     <ul>
       <li><a href="IAM">IAM</a></li>
       <li><a href="EC2-and-EBS">EC2 / EBS</a></li>
+      <li><a href="ELB-and-AutoScaling">ELB and AutoScaling</a></li>
       <li><a href="S3---Simple-Storage-Service">S3</a></li>
       <li>Sub-page two</li>
     </ul>
