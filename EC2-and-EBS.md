@@ -61,3 +61,4 @@ https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/placement-groups.html
 * While restoring an Amazon Elastic Block Store (Amazon EBS) volume from a snapshot, data will be available immediately. The volume is created immediately but the data is loaded lazily. This means that the
 * volume can be accessed upon creation, and if the data being requested has not yet been restored, it will be restored upon first request.
 * Different EBS volumes for different IOPS
+* When you create an EBS volume in an Availability Zone, it is automatically replicated within that zone to prevent data loss due to failure of any single hardware component. 
