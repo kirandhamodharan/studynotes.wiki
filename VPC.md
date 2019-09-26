@@ -1,4 +1,3 @@
-# VPC
 When you create an Amazon VPC, you must specify the IPv4 address.  
 Max - 10.0.0.0/16 [65,536 available addresses],  
 Min - 10.0.0.0/28 [16 addresses]  
