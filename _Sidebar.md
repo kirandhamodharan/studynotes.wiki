@@ -2,6 +2,7 @@
   <li><a href="SaaS,-PaaS,-and-IaaS">SaaS, PaaS, and IaaS</a></li>
   <li>AWS
     <ul>
+      <li><a href="VPC">VPC</a></li>
       <li><a href="IAM">IAM</a></li>
       <li><a href="EC2-and-EBS">EC2 / EBS</a></li>
       <li><a href="ELB-and-AutoScaling">ELB and AutoScaling</a></li>
