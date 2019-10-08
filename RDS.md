@@ -11,3 +11,4 @@
 
 ### ElastiCache
 * in-memory cache. Applications can retrieve data (that does not change often) from ElastiCache instead of DB
+* Types of ElastiCache engines - **MemcacheD** and **Redis**
