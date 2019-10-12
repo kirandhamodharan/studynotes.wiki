@@ -28,7 +28,12 @@
     <ul>
       <li>PostgreSQL
        <ul>
-         <li><a href="Kubernetes---overview">CREATE USER / ROLE</a></li>
+         <li><a href="PostgreSQL---User-Management">CREATE USER / ROLE</a></li>
+       </ul>
+      </li>
+      <li>MySQL
+       <ul>
+         <li><a href="MySQL---User-Management">CREATE USER / ROLE</a></li>
        </ul>
       </li>
     </ul>
