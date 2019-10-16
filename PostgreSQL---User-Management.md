@@ -51,7 +51,7 @@ create role user1 IN role role1 LOGIN PASSWORD 'pass1';
                 "rds-db:connect"
             ],
             "Resource": [
-                "arn:aws:rds-db:us-east-2:861759298157:database-1:role1"
+                "arn:aws:rds-db:region:account-id:dbuser:DbiResourceId/db-user-name"
             ]
         }
     ]
