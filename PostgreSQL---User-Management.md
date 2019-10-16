@@ -38,3 +38,23 @@ GRANT SELECT ON <schema_name>.<table_name> to role1;
 create role user1 IN role role1 LOGIN PASSWORD 'pass1';
 /*********************/
 ```
+
+## Connecting to AWS
+### 1. Create AWS Policy
+```
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Effect": "Allow",
+            "Action": [
+                "rds-db:connect"
+            ],
+            "Resource": [
+                "arn:aws:rds-db:us-east-2:861759298157:database-1:role1"
+            ]
+        }
+    ]
+}
+```
+### 2. Create AWS Role and attach to the policy
