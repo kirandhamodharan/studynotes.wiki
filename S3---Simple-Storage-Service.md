@@ -20,6 +20,16 @@ Availability Zones -   atleast 3 (except for S3 One zone-IA which is 1)
   * For objects larger than 100 megabytes, consider using the ***Multipart Upload*** capability
 * Minimum capacity charge per object - 128KB for Infrequently accessed; 40KB for Glaciers. For IA, if the size is less than 128KB, it will treated as regular.
 
+### Encryption
+1. Server-side
+* **SSE-S3** --> Server-Side Encryption with Amazon S3-Managed Keys. AWS uses its own enterprise-standard keys.
+* **SSE-KMS** --> Server-Side Encryption with Customer Master Keys (CMKs) Stored in AWS KMS
+* **SSE-C** --> Server-Side Encryption with Customer-Provided Keys
+
+2. Client-side
+* encrypting data before sending it to Amazon S3
+* * You can use  Customer Master Keys (CMKs) Stored in AWS KMS or any other key on your System
+
 ### S3 cost
 * Prices for 
   * Storage Used
