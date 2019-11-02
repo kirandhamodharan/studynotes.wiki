@@ -1,4 +1,8 @@
-# GPG
+# Encryption
+## Symmetric and Asymmetric Encryption
+* Symmetric - one key is used for encryption and decryption
+* Asymmetric - 2 keys are used. Public key (shared with all) is used to encrypt and private key is used to decrypt
+# GPG Commands
 ### Generate Key
 `gpg --full-generate-key`
 ### List all keys 
