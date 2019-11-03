@@ -8,3 +8,4 @@
 ### EC2
 * `aws ec2 start-instances --instance-ids <i-??>` -- start a EC2 instance
 * `aws ec2 stop-instances --instance-ids <i-??>` -- stop a EC2 instance
+* `aws ec2 run-instances --image-id ami-<> --count 1 --instance-type t2.micro --key-name <your key> --security-group-ids sg-<sg id> --subnet-id subnet-<subnet> --tag-specifications 'ResourceType=instance,Tags=[{Key=createMode, Value=CLI}]' 'ResourceType=volume,Tags=[{Key=createMode, Value=CLI1}]'` -- create a EC2 instance
