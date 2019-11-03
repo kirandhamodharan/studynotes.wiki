@@ -11,6 +11,7 @@
 * In what ways can you modify a reserved instance?  
 https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ri-modifying.html#ri-modification-limits
 
+* _Burstable_ :- accumulate CPU credits when instance is underutilized and it can be applied during high-demand periods.
 
 * Enhanced networking - features?  
 Enhanced networking uses single root I/O virtualization (SR-IOV) to provide high-performance networking capabilities on supported instance types.   
