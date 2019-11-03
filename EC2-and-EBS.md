@@ -13,6 +13,8 @@ https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ri-modifying.html#ri-modific
 
 * _Burstable_ :- accumulate CPU credits when instance is underutilized and it can be applied during high-demand periods.
 
+* Elastic IP address - By default, when an instance is restarted, the public IP address can change. If the address is to be kept constant, use Elastic IP address.
+
 * Enhanced networking - features?  
 Enhanced networking uses single root I/O virtualization (SR-IOV) to provide high-performance networking capabilities on supported instance types.   
 Enhanced networking provides higher bandwidth, higher packet per second (PPS) performance, and consistently lower inter-instance latencies.  
