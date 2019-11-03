@@ -15,6 +15,9 @@ https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ri-modifying.html#ri-modific
 
 * Elastic IP address - By default, when an instance is restarted, the public IP address can change. If the address is to be kept constant, use Elastic IP address.
 
+* EC2 instance details
+* `curl http://169.254.169.254/latest/meta-data` - Log on to the EC2 instance and run the command to get details of the instance. Dynamic Configuration of IPv4 Link-Local Addresses
+
 * Enhanced networking - features?  
 Enhanced networking uses single root I/O virtualization (SR-IOV) to provide high-performance networking capabilities on supported instance types.   
 Enhanced networking provides higher bandwidth, higher packet per second (PPS) performance, and consistently lower inter-instance latencies.  
