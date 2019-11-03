@@ -74,3 +74,12 @@ https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/placement-groups.html
 * volume can be accessed upon creation, and if the data being requested has not yet been restored, it will be restored upon first request.
 * Different EBS volumes for different IOPS
 * When you create an EBS volume in an Availability Zone, it is automatically replicated within that zone to prevent data loss due to failure of any single hardware component. 
+
+# AWS Systems Manager
+* Helps to manage on-premises and cloud infrastructure. Can schedule patching etc
+
+# Placement Groups
+* Group EC2 instances to get ow-latency.
+* 2 placement group strategies
+* * Cluster - same AZ
+* * Spread - separate instances physically to reduce risk
