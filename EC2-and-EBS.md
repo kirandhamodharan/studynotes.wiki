@@ -1,4 +1,10 @@
 # Elastic Compute Cloud (EC2) and Elastic Block Store (EBS)
+### AMI kinds
+1. Amazon Quick Start AMIs --> popular choices
+2. AWS Marketplace AMIs --> production-ready images provided and supported by industry vendors
+3. Community AMIs --> usually built to meet a specific need
+4. Private AMIs --> images created from your own instance deployments as private AMIs. incorporating autoscaling is an use case.
+* A particular AMI will be available in only a single region
 ### EC2 Instance Types
 ![](https://github.com/kirandhamodharan/studynotes/blob/master/aws/EC2_InstanceTypes.png)
 
