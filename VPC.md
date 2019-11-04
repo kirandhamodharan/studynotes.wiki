@@ -1,6 +1,10 @@
 When you create an Amazon VPC, you must specify the IPv4 address.  
-Max - 10.0.0.0/16 [65,536 available addresses],  
-Min - 10.0.0.0/28 [16 addresses]  
+* Private IP address ranges :-
+  1. 10.0.0.0–10.255.255.255 (10.0.0.0/8)
+  2. 172.16.0.0–172.31.255.255 (172.16.0.0/12)
+  3. 192.168.0.0–192.168.255.255 (192.168.0.0/16)
+
+* **Secondary CIDR Blocks** can also be added after VPC is created. It should be from the same group but not overlapping.
 
 VPC components:
 * Subnets
@@ -20,8 +24,7 @@ Networks (VPNs)
 
 ---
 ## Subnets
-* AWS reserves the first four
-IP addresses and the last IP address
+* AWS reserves the first four IP addresses and the last IP address
 * Subnets reside within one Availability Zone and cannot span zones
 * Types
     * Public - IGW
@@ -29,6 +32,7 @@ IP addresses and the last IP address
     * VPN-only
 * Default Amazon VPC 
     * One public subnet in every Availability Zone within the region, with a netmask of /20.
+* Once an (EC2) instance is created in an subnet it cannot be moved to another one.
 
 ## Route Tables
 * Each subnet must be associated with a route table, which controls the routing for the
