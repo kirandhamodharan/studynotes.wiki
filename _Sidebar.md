@@ -8,7 +8,7 @@
       <li><a href="ELB-and-AutoScaling">ELB and AutoScaling</a></li>
       <li><a href="S3---Simple-Storage-Service">S3</a></li>
       <li><a href="RDS">RDS</a></li>
-      <li><a href="CloudWatch, CloudTrail, AWS Config">CloudTrail,-CloudWatch,-Config</a></li>
+      <li><a href="CloudTrail,-CloudWatch,-Config">CloudWatch, CloudTrail, AWS Config</a></li>
       <li><a href="AWS-CLI">CLI</a></li>
       <li><a href="AWS-Support-Plans">AWS Support Plans</li>
     </ul>
