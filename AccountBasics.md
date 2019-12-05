@@ -3,4 +3,4 @@
 * Authentication - confirming identity
 * Authorization - access to a particular service
 
-* 'Balst Radius' when an account is compromised is limited to the contents of that account only 
+* 'Balst Radius' when an account is compromised is limited to the resources of that account only
