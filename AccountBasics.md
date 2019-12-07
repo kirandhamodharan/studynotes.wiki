@@ -4,7 +4,7 @@
 * Authorization - access to a particular service
 
 
-* 'Balst Radius' when an account is compromised is limited to the resources of that account only. An isolated entity.. Dev account is isolated from a Prod (different) account. Access can given to principals from another account though.
+* 'Blast Radius' - when an account is compromised, the impact is limited to the resources of that account only. An isolated entity.. Dev account is isolated from a Prod (different) account. Access can given to principals from another account though.
 
 ### Region
 * Each AWS Region is a separate geographic area
