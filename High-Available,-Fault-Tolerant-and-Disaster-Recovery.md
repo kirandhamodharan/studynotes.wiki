@@ -11,3 +11,6 @@
 ## RPO / RTO
 
 ![](https://github.com/kirandhamodharan/studynotes/blob/master/aws/rpo_rto.png)
+
+* RPO - maximum targeted period in which data (transactions) might be lost
+* RTO - targeted duration of time and a service level within which a business process must be restored after a disaster
