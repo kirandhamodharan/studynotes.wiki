@@ -5,6 +5,7 @@
       <li><a href="AccountBasics">AWS Account Basics</a></li>
       <li><a href="High-Available,-Fault-Tolerant-and-Disaster-Recovery">High Available, Fault Tolerant and Disaster Recovery</a></li>
       <li><a href="storagetypes">Storage Types - High level</a></li>
+      <li><a href="Network-OSI-7-layers">Network (OSI) 7 layers</a></li>      
       <li><a href="VPC">VPC</a></li>
       <li><a href="IAM">IAM</a></li>
       <li><a href="EC2-and-EBS">EC2 / EBS</a></li>
