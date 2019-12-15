@@ -5,11 +5,13 @@ When you create an Amazon VPC, you must specify the IPv4 address.
   3. 192.168.0.0–192.168.255.255 (192.168.0.0/16)
 
 * **Secondary CIDR Blocks** can also be added after VPC is created. It should be from the same group but not overlapping.
+* Smallest CIDR block - "../28"
+* Biggest CIDR block - "../16"
 
 VPC components:
 * Subnets
 * Route tables
-* Dynamic Host Configuration Protocol (DHCP) option sets
+* Dynamic Host Configuration Protocol (DHCP) option sets - DHCP is the process that assigns an IP address on a network
 * Security groups
 * Network Access Control Lists (ACLs)  
 Below are ***Optional** components*
