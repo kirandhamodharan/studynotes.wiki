@@ -12,6 +12,7 @@ VPC components:
 * Subnets
 * Route tables
 * Dynamic Host Configuration Protocol (DHCP) option sets - DHCP is the process that assigns an IP address on a network
+  * Only one "DHCP Options" can be assigned to a VPC
 * Security groups
 * Network Access Control Lists (ACLs)  
 Below are ***Optional** components*
