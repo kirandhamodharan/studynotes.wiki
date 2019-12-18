@@ -28,6 +28,11 @@ Networks (VPNs)
 ---
 ## Subnets
 * AWS reserves the first four IP addresses and the last IP address
+    * 0: Network address
+    * 1: VPC router
+    * 2: Reserved by AWS. The IP address of the DNS server is the base of the VPC network range plus two. For VPCs with multiple CIDR blocks, the IP address of the DNS server is located in the primary CIDR. We also reserve the base of each subnet range plus two for all CIDR blocks in the VPC. For more information, see Amazon DNS Server.
+    * 3: Reserved by AWS for future use.
+    * last IP address: Network broadcast address. AWS does not support broadcast in a VPC, therefore this address is reserved.
 * Subnets reside within one Availability Zone and cannot span zones
 * Types
     * Public - IGW
