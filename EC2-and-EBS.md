@@ -18,6 +18,8 @@ https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ri-modifying.html#ri-modific
 * EC2 instance details
 * `curl http://169.254.169.254/latest/meta-data` - Log on to the EC2 instance and run the command to get details of the instance. Dynamic Configuration of IPv4 Link-Local Addresses
 
+* **Amazon Elastic Inference** -- Amazon Elastic Inference allows you to attach low-cost GPU-powered acceleration to Amazon EC2 (and Amazon SageMaker instances or Amazon ECS tasks) to reduce the cost of **_running deep_** learning inference by up to 75%.
+
 * Enhanced networking - features?  
 Enhanced networking uses single root I/O virtualization (SR-IOV) to provide high-performance networking capabilities on supported instance types.   
 Enhanced networking provides higher bandwidth, higher packet per second (PPS) performance, and consistently lower inter-instance latencies.  
