@@ -1,11 +1,17 @@
 # Elastic Compute Cloud (EC2) and Elastic Block Store (EBS)
+## AMI
+
 ### AMI kinds
 1. Amazon Quick Start AMIs --> popular choices
 2. AWS Marketplace AMIs --> production-ready images provided and supported by industry vendors
 3. Community AMIs --> usually built to meet a specific need
 4. Private AMIs --> images created from your own instance deployments as private AMIs. incorporating autoscaling is an use case.
-* A particular AMI will be available in only a single region
-### EC2 Instance Types
+* A particular AMI will be available in only a single region (Need to copy it to another region to access it there)
+### What it contains
+* When you create an AMI, snapshot of all EBS volumes associated with the instance are taken. AMI is a configuration that points to the snapshots (and has permission details).
+* You can give permissions to different accounts or make it public.
+
+## EC2 Instance Types
 ![](https://github.com/kirandhamodharan/studynotes/blob/master/aws/EC2_InstanceTypes.png)
 
 * In what ways can you modify a reserved instance?  
