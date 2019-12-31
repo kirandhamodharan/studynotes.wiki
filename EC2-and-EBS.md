@@ -46,6 +46,7 @@ https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/placement-groups.html
     * the data in an instance store persists only during the lifetime of its associated instance.
     * If an instance **reboots** (intentionally or unintentionally), data in the instance store persists.
     * However, data is lost when the instance stops, terminates or the underlying disk drive fails
+  * High performance (High Throughput and IO) since there is no network involved. The storage is in the same host as EC2.
   * If you create an AMI from an instance, the data on its instance store volumes isn't preserved
   * If you change the instance type, an instance store will not be attached to the new instance type.
   * Not all instance types are supported for Instance Store[only some high end ones are supported]
