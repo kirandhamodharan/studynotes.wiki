@@ -39,7 +39,7 @@ https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/placement-groups.html
   3. Spread – strictly places a small group of instances across distinct underlying hardware to reduce correlated failures.  
   * There is **no charge** for creating a placement group.
 
-* Instance stores
+* Instance stores (ephemeral storage)
   * temporary block-level storage
   * low-durability, high-IOPS storage that is included for free with the hourly cost of an instance.
   * Lifetime
