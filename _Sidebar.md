@@ -2,6 +2,7 @@
   <li><a href="SaaS,-PaaS,-and-IaaS">SaaS, PaaS, and IaaS</a></li>
   <li>AWS
     <ul>
+      <li><a href="WAF-and-Shield">WAF and Shield</a></li>
       <li><a href="AccountBasics">AWS Account Basics</a></li>
       <li><a href="High-Available,-Fault-Tolerant-and-Disaster-Recovery">High Available, Fault Tolerant and Disaster Recovery</a></li>
       <li><a href="storagetypes">Storage Types - High level</a></li>
