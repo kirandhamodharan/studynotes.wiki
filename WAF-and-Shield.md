@@ -7,4 +7,4 @@ AWS WAF is a web application firewall that lets you monitor the HTTP and HTTPS r
 create security rules that filter out specific traffic patterns you define :- 
 * SQL injection or cross-site scripting, and rules . 
 
-# AWS Shield
+# AWS Shield(DDoS protection)
