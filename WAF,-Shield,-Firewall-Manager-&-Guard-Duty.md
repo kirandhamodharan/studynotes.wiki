@@ -38,3 +38,15 @@ Two Flavors
 
 # AWS Firewall Manager 
 * AWS Firewall Manager simplifies your AWS WAF Classic, AWS Shield Advanced, and Amazon VPC security groups administration and maintenance tasks across multiple accounts and resources.
+
+# Amazon Guard​Duty
+* GuardDuty analyzes tens of billions of events across multiple AWS data sources, such as AWS CloudTrail, Amazon VPC Flow Logs, and DNS logs
+* Provides recommendations - console or generate cloud trail events
+* Account
+  * Master account - one account. Need not be the organization master account
+  * Member account - can only be member for one master account
+* After the event facts to take any corrective action for preventing future issues
+* Requires Service Role to other services to get data
+* Trusted IP list - you can define per account. These IDs are excluded from findings
+* Threat List - is common for all organizations
+
