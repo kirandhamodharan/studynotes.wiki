@@ -11,7 +11,7 @@ A simple storage service that offers an extremely durable, highly available, and
   * ***Amazon S3 Glacier*** (S3 Glacier) and 
   * ***Amazon S3 Glacier Deep Archive*** (S3 Glacier Deep Archive) for long-term archive and digital preservation (that is accessed once or twice in a year. Have a min of 180 days of storage). 
 
-Durability - 11 9's (99.999999999)  
+Durability - **11 9's (99.999999999)** for all storage classes
 Availability Zones -   atleast 3 (except for S3 One zone-IA which is 1)  
 
 ### Size of files
