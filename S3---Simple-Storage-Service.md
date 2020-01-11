@@ -14,6 +14,9 @@ A simple storage service that offers an extremely durable, highly available, and
 Durability - **11 9's (99.999999999)** for all storage classes
 Availability Zones -   atleast 3 (except for S3 One zone-IA which is 1)  
 
+## S3 Storage classes
+![](https://github.com/kirandhamodharan/studynotes/blob/master/aws/S3_Types.png)
+
 ### Size of files
 * 0 bytes to a maximum of 5 terabytes
 * 5 gigabytes - largest object that can be uploaded in a single PUT
