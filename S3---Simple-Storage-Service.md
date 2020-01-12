@@ -23,6 +23,12 @@ https://aws.amazon.com/s3/reduced-redundancy/
 Potential paths
 ![](https://github.com/kirandhamodharan/studynotes/blob/master/aws/S3_life_cycle.png)
 
+## Versioning
+* By default, no versions. If you upload a file with the same key (name), it will override existing one.
+* **bucket level** - Versioning is enabled at _bucket level_
+* When versioning is enabled, VersionId is added to the object.
+* Deleting only adds a delete marker to the object. (delete marker can be deleted as well)
+
 ### Size of files
 * 0 bytes to a maximum of 5 terabytes
 * 5 gigabytes - largest object that can be uploaded in a single PUT
