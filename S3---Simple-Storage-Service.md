@@ -19,6 +19,10 @@ https://aws.amazon.com/s3/reduced-redundancy/
 ## S3 Storage classes
 ![](https://github.com/kirandhamodharan/studynotes/blob/master/aws/S3_Types.png)
 
+## S3 Life Cycle
+Potential paths
+![](https://github.com/kirandhamodharan/studynotes/blob/master/aws/S3_life_cycle.png)
+
 ### Size of files
 * 0 bytes to a maximum of 5 terabytes
 * 5 gigabytes - largest object that can be uploaded in a single PUT
