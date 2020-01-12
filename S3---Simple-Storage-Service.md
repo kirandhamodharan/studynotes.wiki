@@ -157,6 +157,13 @@ Amazon S3 Transfer Acceleration enables fast, easy, and secure transfers of file
 * No additional cost
 ### Cross-Region Replication
 * Automatically replicates data between AWS Regions.
+* SSE-S3, SSE-KMS and un-encrypted are supported
+* SSE-C (Encrypted using Customer Managed Keys) are not supported
+* **Object ownership**
+  * By default, it will be same as the source (can be changed when replication is set up)
+  * If replicated to another account, you could end up with a bucket with owner from another user
+* Life cycle events are not replicated
+
 ## Amazon S3 and IPv6
 * You can get started by pointing your application to Amazon S3’s new “dual-stack” endpoint, which supports access over both IPv4 and IPv6.
 * Current limitations: IPv6 support is not currently available when using Website Hosting and access via BitTorrent. All other features should work as expected when accessing Amazon S3 using IPv6.
