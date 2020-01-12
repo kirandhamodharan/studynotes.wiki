@@ -37,13 +37,15 @@ Potential paths
 
 ### Encryption
 1. Server-side
-* **SSE-S3** --> Server-Side Encryption with Amazon S3-Managed Keys. AWS uses its own enterprise-standard keys.
-* **SSE-KMS** --> Server-Side Encryption with Customer Master Keys (CMKs) Stored in AWS KMS. [Differences from SSE-SE - different access for KMS. you can control the keys (like rotation), KMS logging]
-* **SSE-C** --> Server-Side Encryption with Customer-Provided Keys
+  * **SSE-S3** --> Server-Side Encryption with Amazon S3-Managed Keys. AWS uses its own enterprise-standard keys.
+  * **SSE-KMS** --> Server-Side Encryption with Customer Master Keys (CMKs) Stored in AWS KMS. [Differences from SSE-SE - different access for KMS. you can control the keys (like rotation), KMS logging]
+  * **SSE-C** --> Server-Side Encryption with Customer-Provided Keys
 
 2. Client-side
-* encrypting data before sending it to Amazon S3
-* * You can use  Customer Master Keys (CMKs) Stored in AWS KMS or any other key on your System
+  * encrypting data before sending it to Amazon S3
+  * * You can use  Customer Master Keys (CMKs) Stored in AWS KMS or any other key on your System
+* Encryption is done for individual objects,  at Bucket level, you can set the default encryption behavior (that can be different when set at object level).
+* Bucket policies can be used to enforce encryption
 
 ### S3 cost
 * Prices for 
