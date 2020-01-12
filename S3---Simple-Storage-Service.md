@@ -145,6 +145,9 @@ Amazon S3 Transfer Acceleration enables fast, easy, and secure transfers of file
 * S3 Batch Operations is a feature that you can use to automate the execution, management, and auditing of a specific S3 request or Lambda function across many objects stored in Amazon S3.
 ### S3 Object Lock
 * Amazon S3 Object Lock is a new Amazon S3 feature that blocks object version deletion during a customer-defined retention period so that you can enforce retention policies as an added layer of data protection or for regulatory compliance.
+* Needs to be enabled at bucket level(during creation)
+* Legal hold is similar, but with no expiration time (typically when you need to lock a file for legal investigations).
+* Cross-region replication is supported for buckets with Object lock enabled.
 ### S3 CloudWatch Metrics
 * You can use the AWS Management Console to enable the generation of 1-minute CloudWatch request metrics for your S3 bucket or configure filters for the metrics using a prefix or object tag. 
 ### S3 Lifecycle Management
