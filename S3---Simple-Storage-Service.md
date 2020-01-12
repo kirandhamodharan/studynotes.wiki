@@ -73,7 +73,9 @@ IAM Policies and Bucket Policies and ACLs
 * S3 ACLs - 3 ACLs is a legacy access control mechanism that predates IAM. As a general rule, AWS recommends using S3 bucket policies or IAM policies for access control. 
   * S3 ACL is a sub-resource that’s attached to every S3 bucket and object.
 * **the authorization decision depends on the union of all the IAM policies, S3 bucket policies, and S3 ACLs that apply. (In accordance with the principle of least-privilege)**
-
+### Pre-sign 
+* Pre-sign to get a temporary URL that can access the object.
+`aws s3 presign <s3://...>`
 
 ### Amazon VPC Endpoint for Amazon S3
 * You can limit access to your bucket from a specific Amazon VPC Endpoint or a set of endpoints using Amazon S3 bucket policies
