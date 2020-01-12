@@ -38,7 +38,7 @@ Potential paths
 ### Encryption
 1. Server-side
 * **SSE-S3** --> Server-Side Encryption with Amazon S3-Managed Keys. AWS uses its own enterprise-standard keys.
-* **SSE-KMS** --> Server-Side Encryption with Customer Master Keys (CMKs) Stored in AWS KMS
+* **SSE-KMS** --> Server-Side Encryption with Customer Master Keys (CMKs) Stored in AWS KMS. [Differences from SSE-SE - different access for KMS. you can control the keys (like rotation), KMS logging]
 * **SSE-C** --> Server-Side Encryption with Customer-Provided Keys
 
 2. Client-side
