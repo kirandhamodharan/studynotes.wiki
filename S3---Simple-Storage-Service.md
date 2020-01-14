@@ -169,3 +169,18 @@ Amazon S3 Transfer Acceleration enables fast, easy, and secure transfers of file
 ## Amazon S3 and IPv6
 * You can get started by pointing your application to Amazon S3’s new “dual-stack” endpoint, which supports access over both IPv4 and IPv6.
 * Current limitations: IPv6 support is not currently available when using Website Hosting and access via BitTorrent. All other features should work as expected when accessing Amazon S3 using IPv6.
+
+# Glacier
+* Contains "VAULT" and archives
+* Vault name is unique for the region for the account (unlike S3 that is global)
+* 1000 vaults per region
+* No user defined metadata is stored on archive
+* Archive can have a description that is set when creating
+* No updates are done to the archives after they are created.
+* Retrieval
+  * Types
+    * Standard (3- 5 hrs)
+    * Expedited (1 - 2 min for 250 GB)
+    * Bulk (5 - 7 hrs) - Most economical
+  * You can retrieve part of a archive if you know the details 
+ 
