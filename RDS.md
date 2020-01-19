@@ -2,27 +2,27 @@
 * 6 DB Engines supported - Aurora, MySQL, PostgreSQL, MariaDB, Oracle, SQLServer
 * Subnet groups -> Group of Subnets  
 * Multi-AZ --> High Availability
- * For disaster recovery. AWS automatically takes care of pointing to secondary if primary fails
- * Synchronous replication happens between Primary and Secondary
- * You cannot access secondary directly.
+  * For disaster recovery. AWS automatically takes care of pointing to secondary if primary fails
+  * Synchronous replication happens between Primary and Secondary
+  * You cannot access secondary directly.
 * **Encryption** at rest
- * TDE (Transparent data encryption) is supported by few databases Oracle, MS SQL
- * KMS keys can be used otherwise
- * can be enabled only when the database is created
+  * TDE (Transparent data encryption) is supported by few databases Oracle, MS SQL
+  * KMS keys can be used otherwise
+  * can be enabled only when the database is created
 * Backup
- * Backed up to S3
- * Automatic backup
-  * Data retention: Default 7 days when created using console or 1 day when created using API
-  * 35 days MAX
-  * 0 means disable backup
-  * Automatic backup also backs up transaction logs. So you can go to any point for which the data is available
- * Manual backup
-  * Explicit back ups. Can restore to that one point
-  * Restoring - Create a new DB from the backup
+  * Backed up to S3
+  * Automatic backup
+    * Data retention: Default 7 days when created using console or 1 day when created using API
+    * 35 days MAX
+    * 0 means disable backup
+    * Automatic backup also backs up transaction logs. So you can go to any point for which the data is available
+  * Manual backup
+    * Explicit back ups. Can restore to that one point
+    * Restoring - Create a new DB from the backup
 * Monitoring
- * Enable detailed monitoring (available in CloudWatch)
- * Granularity can be set from 1 to 60 sec
- * Additionally, database logs can be exported to CloudWatch
+  * Enable detailed monitoring (available in CloudWatch)
+  * Granularity can be set from 1 to 60 sec
+  * Additionally, database logs can be exported to CloudWatch
 * ReadReplica --> Another copy for performance improvements. The primary and secondary have separate DNS
 * Database Option Groups --> Group and easily enable any optional functionality, such as Oracle or SQL Server data encryption, or MySQL 5.6 memcached support.
 * Two models for licensing - License included or Bring your own license
