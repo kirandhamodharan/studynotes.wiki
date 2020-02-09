@@ -5,7 +5,7 @@
 * **Namespace**
   * isolated from each other
   * AWS namespaces typically use the convention: AWS/service. Eg: AWS/RDS, AWS/EC2, AWS/DMS etc
-* **Metric**
+* **Metrics**
   * set of data points that are published to CloudWatch.
   * Metrics cannot be deleted, but they automatically expire after 15 months
   * Each metric data point **_must_** be associated with a _time stamp_. The time stamp can be up to **two weeks in the past** and **up to two hours into the future**. If no time stamp is provided, CloudWatch creates a time stamp based on when the data point was received.
@@ -23,3 +23,6 @@
   * Example, statistics for a specific EC2 instance by specifying the _InstanceId_ dimension
   * Dimension Combinations - CloudWatch treats each unique combination of dimensions as a separate metric.
     * Eg:- For metric -- `Dimensions: Server=Prod, Domain=Frankfurt, Unit: Count, Timestamp: 2016-10-31T12:30:00Z, Value: 105`, you can't retrieve statistics for `Server=Prod`
+  * **Alarms**
+    * An alarm watches a single metric over a specified time period, and performs one or more specified actions, based on the value of the metric relative to a threshold over time
+    * The action is a notification sent to an Amazon SNS topic or an Auto Scaling policy
