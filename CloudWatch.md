@@ -26,3 +26,18 @@
   * **Alarms**
     * An alarm watches a single metric over a specified time period, and performs one or more specified actions, based on the value of the metric relative to a threshold over time
     * The action is a notification sent to an Amazon SNS topic or an Auto Scaling policy
+
+
+## Cloudwatch Alarms
+  * Define thresholds for the metrics
+  * States - OK, ALARM, INSUFFICIENT DATA
+  * Actions can be SNS or Autoscaling
+
+## Cloudwatch Logs
+  * **Log groups**
+    * groups of log streams that share the same retention, monitoring, and access control settings
+    * Each log stream has to belong to one log group
+    * Helps with access control and defining parameters to similar log streams
+  * **Log Stream** - log stream is a sequence of log events that share the same source
+  * Log Event - Each line of a log [timestamp + a String message]
+  * Metric Filter - Define a metric based on the pattern from the log.
