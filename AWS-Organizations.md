@@ -13,5 +13,7 @@
 
 * An OU can have exactly one parent, and currently each account can be a member of exactly one OU.
 * When you attach a policy to one of the nodes in the hierarchy, it flows down and affects all the branches (OUs) and leaves (accounts) beneath it
-
-
+* Feature Set - AWS Organizations has two available feature sets:
+  1. All features
+  2. Consolidated Billing Only
+* The master account isn't affected by any **SCP**
