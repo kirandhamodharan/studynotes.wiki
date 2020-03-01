@@ -19,6 +19,7 @@
            <li><a href="Databases">Overview</a></li>
            <li><a href="RDS">RDS</a></li>
            <li><a href="Aurora">Aurora</a></li>
+           <li><a href="DynamoDB">DynamoDB</a></li>
         <ul>  
       </li>
       <li><a href="CloudTrail,-CloudWatch,-Config">CloudWatch, CloudTrail, AWS Config</a></li>
