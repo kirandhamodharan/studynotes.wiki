@@ -9,7 +9,7 @@
 * Primary Key - contains a Partition Key and a Sort Key 
 * Attributes -- elements that are non-mandatory
 
-### Capacity
+### Read and Write Capacity Units [Query and Scan]
 * Read and Write Capacity Units (RCU and WCU) are specified at table creation time
 * When an Item (row) is read, memory for all the attributes of that items are consumed.
 * 1 RCU = 4KB and 1 RCU = 1 KB
@@ -21,3 +21,26 @@
 * **Scan**
   * Everything in the table is returned
   * Use - Search is not restricted by Primary Key. Any attribute can be used as filter
+
+### Partitions
+* 10GB MAX
+* 1000 WCU / 3000 RCU MAX
+
+### Consistency model
+* Eventual consistency
+* Some operations allow Immediate consistency
+* Save using eventual consistency - only 1/2 of capacity units are consumed [compared to full capacity in Immediate consistency operations]
+
+### Backups and restore
+* Data, Meta-data, Capacity Units, and _Indexes_ are backed
+* Backups are stored in **S3**
+* In addition, point in time recovery can be enabled. Allows restore to any point in 35 days
+
+### Encryption - can be enabled if needed [not by default]
+
+### Transaction
+* Newer feature - Atomic transaction is now supported
+
+### Reserved capacity
+* Save using reserved capacity if known earlier
+
