@@ -77,7 +77,9 @@ https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/placement-groups.html
   * Use Cases - Colder data requiring fewer scans per day
   * maximum throughput of 250 MB/s per volume.
   * lowest cost per GB of all EBS volume types
-    
+
+![](https://github.com/kirandhamodharan/studynotes/blob/master/aws/EBS_VolumeTypes.png)    
+
 * while taking a snapshot of an Amazon Elastic Block Store (Amazon EBS) volume, there is NO downtime
 * While restoring an Amazon Elastic Block Store (Amazon EBS) volume from a snapshot, data will be available immediately. The volume is created immediately but the data is loaded lazily. This means that the
 * volume can be accessed upon creation, and if the data being requested has not yet been restored, it will be restored upon first request.
@@ -88,7 +90,7 @@ https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/placement-groups.html
 * Helps to manage on-premises and cloud infrastructure. Can schedule patching etc
 
 # Placement Groups
-* Group EC2 instances to get ow-latency.
+* Group EC2 instances to get low-latency.
 * 2 placement group strategies
 * * Cluster - same AZ
 * * Spread - separate instances physically to reduce risk
