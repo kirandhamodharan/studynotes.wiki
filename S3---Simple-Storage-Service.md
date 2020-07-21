@@ -6,7 +6,7 @@ A simple storage service that offers an extremely durable, highly available, and
 * ***S3 Intelligent-Tiering*** - for data with unknown or changing access patterns. Availability - 99.99%
 * Infrequent Access
   * ***S3 Standard-Infrequent Access*** (S3 Standard-IA). (Availability - 99.9%) and
-  * ***S3 One Zone-Infrequent Access*** (S3 One Zone-IA) for long-lived, but less frequently accessed data. (Availability - **99.5**%). Unlike WC2 respources, users do not pick the Availability Zone.
+  * ***S3 One Zone-Infrequent Access*** (S3 One Zone-IA) for long-lived, but less frequently accessed data. (Availability - **99.5**%). Users cannot pick the Availability Zone.
 * Archive (Availability - 99.99%)
   * ***Amazon S3 Glacier*** (S3 Glacier) and 
   * ***Amazon S3 Glacier Deep Archive*** (S3 Glacier Deep Archive) for long-term archive and digital preservation (that is accessed once or twice in a year. Have a min of 180 days of storage). 
