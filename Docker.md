@@ -28,7 +28,7 @@
 * `docker run -d -p 80:80 webserver-image:v1` [Binds port on the container to the Host `-p <host port:container port>`]
 * `docker run -d --name redisMapped -v /opt/docker/data/redis:/data redis` [-v option::: maps path on Docker Host to the containers]
 * `docker run -it ubuntu bash` .....allows to get access to a bash shell inside of a container.   
-`docker run -it webapp:v1 /bin/sh`
+`docker run -it webapp:v1 /bin/sh` [for alpine based images]
 * `docker run -e NODE_ENV=production` .. allows you to set environment variable
 ```````
 To create a static web server using nginx server
