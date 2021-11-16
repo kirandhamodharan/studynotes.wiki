@@ -31,7 +31,9 @@
   <li><a href="Micronaut">Micronaut</a></li>
   <li>Security
     <ul>
+      <li><a href="Openssl-commands">openssl Commands</a></li>
       <li><a href="GPG---Encryption">GPG Commands</a></li>
+      <li><a href="AWS-KMS-Commands">AWS KMS</a></li>
     </ul>   
   </li>
   <li><a href="12-factor-apps">Twelve Factor Apps</a></li>
