@@ -29,7 +29,11 @@
   </li>
   <li><a href="Docker">Docker</a></li>
   <li><a href="Micronaut">Micronaut</a></li>
-  <li><a href="GPG---Encryption">Encryption</a></li>
+  <li>Security
+    <ul>
+      <li><a href="GPG---Encryption">GPG Commands</a></li>
+    </ul>   
+  </li>
   <li><a href="12-factor-apps">Twelve Factor Apps</a></li>
   <li>Kubernetes
     <ul>
