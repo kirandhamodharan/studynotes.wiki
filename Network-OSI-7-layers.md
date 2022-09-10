@@ -3,7 +3,12 @@
 1. Physical 
 * Network interface card
 * Medium - electric (copper), optic (fiber), WiFi (radio frequency - RF)
-2. Data Link - node-to-node data transfer and fixing any errors. Two sublayers - MAC(Media Access Control) and LLC (Logical Link Control) layer
+2. Data Link
+* Frames are introduced in this layer. (uses layer1 for transmission)
+https://en.wikipedia.org/wiki/Ethernet_frame
+* Frames contain source / destination **MAC** address, payload. (Layer1 does not have MAC address)
+* CSMA/CD (Carrier Sense Multiple Access with Collision Detection) helps hosts to decide when to send packets on a network avoids collision
+* Switch is a Layer2 device that can be used to connect multiple layer2 devices. It maintains a MAC Address Table 
 3. Network - responsible for packet forwarding, including routing through different routers 
 ### Host Layers  
 4.  Transport - Eg: TCP (Transmission Control Protocol). TCP and UDP (User Datagram Protocol) port numbers work at Layer 4, while IP addresses work at Layer 3, the Network Layer
